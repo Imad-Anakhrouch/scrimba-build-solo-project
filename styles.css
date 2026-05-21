@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #f6f7fb 0%, #e7edf7 100%);
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f3347;
+}
+
+.first-section {
+  position: relative;
+  background-image: url(image/muenster.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 420px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border-radius: 0 0 18px 18px;
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+.first-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 42, 78, 0.5);
+}
+
+.first-section > * {
+  position: relative;
+  z-index: 1;
+}
+
+#visit-muenster-title {
+  font-size: 42px;
+  margin-bottom: 8px;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.16);
+  color: #f5f8ff;
+  border-radius: 999px;
+}
+
+#visit-muenster-subtitle {
+  font-size: 20px;
+  margin: 0;
+  padding: 12px 20px;
+  max-width: 760px;
+  color: #eff2fb;
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+}
+
+.second-section {
+  padding: 40px 20px;
+  background: rgba(255, 255, 255, 0.88);
+}
+
+#top-3-places {
+  margin-top: 0;
+  margin-bottom: 26px;
+  font-size: 32px;
+  color: #223652;
+}
+
+.top-three-places {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.top-three-places > div {
+  flex: 1;
+  min-width: 240px;
+  max-width: 300px;
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 18px 40px rgba(40, 60, 90, 0.08);
+}
+
+.top-three-places img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 14px;
+}
+
+.place-titel {
+  margin: 0 0 10px;
+  font-size: 22px;
+  color: #1a2e46;
+}
+
+.top-three-places p {
+  margin: 0;
+  line-height: 1.6;
+  color: #455a79;
+}
+
+.third-section {
+  padding: 40px 20px 60px;
+  background: #eff4fc;
+}
+
+.third-section h2 {
+  margin: 0 0 20px;
+  color: #1f3347;
+}
+
+.my-card {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 24px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #375a8c 0%, #243d63 100%);
+  color: #f8fafc;
+  box-shadow: 0 20px 50px rgba(34, 55, 90, 0.15);
+}
+
+#Me-image {
+  width: 120px;
+  height: 160px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.my-card p {
+  margin: 0;
+  line-height: 1.8;
+  text-align: left;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+.my-card > p{
+   font-size: larger;
+   font-weight: bold;
+}
